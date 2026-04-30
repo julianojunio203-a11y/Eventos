@@ -1,0 +1,121 @@
+function calcular() {
+  if (!data.nivel) { showToast('Selecione o nível do evento!'); return; }
+  if (!data.somDJ && !data.somBanda) { showToast('Selecione pelo menos um tipo de som!'); return; }
+
+  // =====================
+  // 🔊 SOM REAL
+  // =====================
+  let somNome, somPreco, somDesc;
+
+  if (data.pessoas <= 100) {
+    somNome = 'PA 2x2';
+    somPreco = 1500;
+    somDesc = 'Sistema ideal para até 100 pessoas';
+  } else if (data.pessoas <= 300) {
+    somNome = 'PA 4x4';
+    somPreco = 3000;
+    somDesc = 'Sistema para eventos médios';
+  } else {
+    somNome = 'PA Grande';
+    somPreco = 5000;
+    somDesc = 'Sistema de grande porte';
+  }
+
+  if (data.somBanda) {
+    somPreco += 1000;
+  }
+
+  // =====================
+  // 💡 ILUMINAÇÃO (INCLUSA)
+  // =====================
+  let luzNome = 'Iluminação Profissional';
+  let luzPreco = 0;
+  let luzDesc = '4 Moving 9R + 6 Strobo RGBW + 6 PAR LED + 2 COB';
+
+  // =====================
+  // 📺 LED
+  // =====================
+  let ledPreco = data.temLED ? 2000 : 0;
+
+  // =====================
+  // EXTRAS
+  // =====================
+  const extras = [];
+
+  if (data.temPista) {
+    extras.push({ nome: 'Pista Paris', preco: 800, icon: '💃' });
+  }
+
+  if (data.ambiente === 'Externo') {
+    extras.push({ nome: 'Logística externa', preco: 500, icon: '🚚' });
+  }
+
+  const extrasTotal = extras.reduce((s,e)=>s+e.preco,0);
+
+  // =====================
+  // TOTAL
+  // =====================
+  const total = somPreco + luzPreco + ledPreco + extrasTotal;
+
+  // =====================
+  // TIPOS DE SOM
+  // =====================
+  const somTipos = [];
+  if (data.somDJ) somTipos.push('DJ');
+  if (data.somBanda) somTipos.push('Banda');
+  const somTipoLabel = somTipos.join(' + ');
+
+  // =====================
+  // RESULTADOS (USA SEU LAYOUT)
+  // =====================
+
+  document.getElementById('result-som').innerHTML = `
+    <div class="result-item"><div class="ri-dot"></div>
+    <div class="ri-text"><strong>${somNome}</strong><br>${somDesc}</div></div>
+
+    <div class="result-item"><div class="ri-dot"></div>
+    <div class="ri-text">Formato: <strong>${somTipoLabel}</strong></div></div>
+  `;
+
+  document.getElementById('result-luz').innerHTML = `
+    <div class="result-item"><div class="ri-dot"></div>
+    <div class="ri-text"><strong>${luzNome}</strong><br>${luzDesc}</div></div>
+  `;
+
+  if (data.temLED) {
+    document.getElementById('result-led-card').style.display = 'block';
+    document.getElementById('result-led').innerHTML = `
+      <div class="result-item"><div class="ri-dot"></div>
+      <div class="ri-text"><strong>Painel de LED 4x2</strong><br>Alta definição para eventos</div></div>
+    `;
+  } else {
+    document.getElementById('result-led-card').style.display = 'none';
+  }
+
+  if (extras.length > 0) {
+    document.getElementById('result-extras-card').style.display = 'block';
+    document.getElementById('result-extras').innerHTML = extras.map(e =>
+      `<div class="result-item"><div class="ri-dot"></div>
+      <div class="ri-text">${e.icon} <strong>${e.nome}</strong></div></div>`
+    ).join('');
+  } else {
+    document.getElementById('result-extras-card').style.display = 'none';
+  }
+
+  document.getElementById('price-total').textContent = `R$ ${total.toLocaleString('pt-BR')}`;
+  document.getElementById('price-range').textContent = 'Valor estimado baseado nas escolhas';
+
+  document.getElementById('price-breakdown').innerHTML = `
+    <div class="pb-item"><span>🔊 ${somNome}</span><span>R$ ${somPreco}</span></div>
+    <div class="pb-item"><span>💡 Iluminação</span><span>Incluso</span></div>
+    ${data.temLED ? `<div class="pb-item"><span>📺 LED 4x2</span><span>R$ 2000</span></div>` : ''}
+    ${extras.map(e => `<div class="pb-item"><span>${e.icon} ${e.nome}</span><span>R$ ${e.preco}</span></div>`).join('')}
+    <div class="pb-item" style="font-weight:700;color:var(--accent)">
+      <span>Total</span><span>R$ ${total.toLocaleString('pt-BR')}</span>
+    </div>
+  `;
+
+  window._resultData = { total };
+
+  showScreen('screen-result');
+}
