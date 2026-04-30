@@ -1,0 +1,471 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://www.lncc.br/~borges/php/testar.html
+Subject: Simulador de Eventos
+Date: Wed, 29 Apr 2026 20:54:37 -0300
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--YB42YdBBoEZlWSQYHUZMdsLy9lErGVZtsa2DEk3lUA----"
+
+
+------MultipartBoundary--YB42YdBBoEZlWSQYHUZMdsLy9lErGVZtsa2DEk3lUA----
+Content-Type: text/html
+Content-ID: <frame-041C69DBA6265E2721AC1B41C621F84B@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://www.lncc.br/~borges/php/testar.html
+
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1252"><link rel="stylesheet" type="text/css" href="cid:css-fb91b9c1-a58e-4faa-b2b6-812d04ef2349@mhtml.blink" /></head><body>cat &gt; /home/user/agent/app-staging/event-simulator.html &lt;&lt; 'HTMLEOF'
+
+
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulador de Eventos</title>
+
+
+
+<div class="particles" id="particles"><div class="particle" style="left: 41.3719%; width: 64.873px; height: 64.873px; animation-duration: 16.0743s; animation-delay: 12.2346s;"></div><div class="particle" style="left: 0.670632%; width: 40.661px; height: 40.661px; animation-duration: 25.1983s; animation-delay: 15.8267s;"></div><div class="particle" style="left: 3.96933%; width: 77.8987px; height: 77.8987px; animation-duration: 32.7319s; animation-delay: 13.3485s;"></div><div class="particle" style="left: 6.74508%; width: 29.098px; height: 29.098px; animation-duration: 24.3218s; animation-delay: 3.32776s;"></div><div class="particle" style="left: 98.8091%; width: 25.7108px; height: 25.7108px; animation-duration: 17.2949s; animation-delay: 5.32233s;"></div><div class="particle" style="left: 2.58354%; width: 46.0434px; height: 46.0434px; animation-duration: 19.392s; animation-delay: 17.6996s;"></div><div class="particle" style="left: 12.8018%; width: 60.2316px; height: 60.2316px; animation-duration: 15.8497s; animation-delay: 9.26866s;"></div><div class="particle" style="left: 58.9351%; width: 76.1674px; height: 76.1674px; animation-duration: 24.8275s; animation-delay: 2.787s;"></div><div class="particle" style="left: 58.06%; width: 31.582px; height: 31.582px; animation-duration: 25.4798s; animation-delay: 6.91441s;"></div><div class="particle" style="left: 60.6102%; width: 63.7278px; height: 63.7278px; animation-duration: 31.5433s; animation-delay: 16.0201s;"></div><div class="particle" style="left: 60.3502%; width: 68.9125px; height: 68.9125px; animation-duration: 33.5761s; animation-delay: 7.58403s;"></div><div class="particle" style="left: 21.8996%; width: 52.4405px; height: 52.4405px; animation-duration: 26.745s; animation-delay: 10.6019s;"></div><div class="particle" style="left: 6.72601%; width: 79.3766px; height: 79.3766px; animation-duration: 21.4909s; animation-delay: 3.76372s;"></div><div class="particle" style="left: 46.8204%; width: 52.3421px; height: 52.3421px; animation-duration: 24.8601s; animation-delay: 17.9517s;"></div><div class="particle" style="left: 4.83129%; width: 39.3439px; height: 39.3439px; animation-duration: 21.981s; animation-delay: 5.96554s;"></div><div class="particle" style="left: 12.5417%; width: 58.2238px; height: 58.2238px; animation-duration: 31.7813s; animation-delay: 14.7836s;"></div><div class="particle" style="left: 0.750317%; width: 40.8959px; height: 40.8959px; animation-duration: 27.535s; animation-delay: 15.226s;"></div><div class="particle" style="left: 84.9447%; width: 77.3554px; height: 77.3554px; animation-duration: 27.4519s; animation-delay: 3.79186s;"></div></div>
+<div class="app">
+  <header>
+    <div class="logo">&#127914;</div>
+    <div class="brand">Evento<span>Pro</span></div>
+  </header>
+
+  <!-- HOME -->
+  <div class="screen active" id="screen-home">
+    <div class="hero">
+      <div class="hero-icon">&#127881;</div>
+      <h1>Monte a estrutura <span>ideal</span> para seu evento</h1>
+      <p>Responda algumas perguntas e receba uma recomendação personalizada de som, iluminação, LED e muito mais — com estimativa de preço na hora.</p>
+      <button class="btn-primary">&#10024; Simular meu evento</button>
+    </div>
+    <div class="features">
+      <div class="feat-card"><div class="feat-icon">&#128266;</div><h4>Som Profissional</h4><p>Recomendação de equipamentos conforme o porte</p></div>
+      <div class="feat-card"><div class="feat-icon">&#128161;</div><h4>Iluminação</h4><p>De básica a premium com moving lights</p></div>
+      <div class="feat-card"><div class="feat-icon">&#128250;</div><h4>Painel de LED</h4><p>Para eventos médios e grandes com impacto visual</p></div>
+      <div class="feat-card"><div class="feat-icon">&#128176;</div><h4>Estimativa Rápida</h4><p>Preço estimado instantaneamente</p></div>
+    </div>
+  </div>
+
+  <!-- STEP 1 -->
+  <div class="screen" id="screen-step1">
+    <div class="progress-wrap">
+      <div class="progress-bar-bg"><div class="progress-bar-fill" style="width:25%"></div></div>
+      <div class="progress-text">Etapa 1 de 3 — Tipo e porte do evento</div>
+    </div>
+    <div class="form-section">
+      <div class="section-title">Que tipo de evento é? &#127882;</div>
+      <div class="section-subtitle">Selecione a categoria do seu evento</div>
+      <div class="option-grid cols2" id="tipo-evento">
+        <div class="option-card" data-value="Casamento"><div class="oc-icon">&#128141;</div><div class="oc-label">Casamento</div></div>
+        <div class="option-card" data-value="Aniversário"><div class="oc-icon">&#127874;</div><div class="oc-label">Aniversário</div></div>
+        <div class="option-card" data-value="Show"><div class="oc-icon">&#127928;</div><div class="oc-label">Show / Festa</div></div>
+        <div class="option-card" data-value="Corporativo"><div class="oc-icon">&#127970;</div><div class="oc-label">Corporativo</div></div>
+      </div>
+    </div>
+    <div class="form-section">
+      <div class="section-title">Quantas pessoas? &#128101;</div>
+      <div class="section-subtitle">Número estimado de convidados</div>
+      <div class="number-input-wrap">
+        <button class="num-btn">&#8722;</button>
+        <input type="number" id="qtd-pessoas" value="100" min="10" max="5000">
+        <button class="num-btn">+</button>
+      </div>
+      <div style="text-align:center;margin-top:10px;font-size:13px;color:var(--text2)" id="pessoas-label">Evento médio</div>
+    </div>
+    <div class="form-section">
+      <div class="section-title">Duração do evento &#9201;&#65039;</div>
+      <div class="section-subtitle">Quantas horas de evento?</div>
+      <div class="slider-wrap">
+        <input type="range" id="duracao" min="2" max="12" value="6" step="1">
+        <div class="slider-labels"><span>2h</span><span>4h</span><span>6h</span><span>8h</span><span>10h</span><span>12h</span></div>
+      </div>
+      <div style="text-align:center;margin-top:12px;font-size:20px;font-weight:700" id="duracao-label">6 horas</div>
+    </div>
+    <div class="form-nav">
+      <button class="btn-back">&#8592; Voltar</button>
+      <button class="btn-primary">Continuar &#8594;</button>
+    </div>
+  </div>
+
+  <!-- STEP 2 -->
+  <div class="screen" id="screen-step2">
+    <div class="progress-wrap">
+      <div class="progress-bar-bg"><div class="progress-bar-fill" style="width:55%"></div></div>
+      <div class="progress-text">Etapa 2 de 3 — Espaço e ambiente</div>
+    </div>
+    <div class="form-section">
+      <div class="section-title">Ambiente do evento &#127807;</div>
+      <div class="section-subtitle">Onde acontecerá o evento?</div>
+      <div class="option-grid cols2" id="ambiente">
+        <div class="option-card" data-value="Interno"><div class="oc-icon">&#127968;</div><div class="oc-label">Interno</div><div class="oc-sub">Salão, clube, etc.</div></div>
+        <div class="option-card" data-value="Externo"><div class="oc-icon">&#127795;</div><div class="oc-label">Externo</div><div class="oc-sub">Área aberta, sítio, etc.</div></div>
+      </div>
+    </div>
+    <div class="form-section">
+      <div class="section-title">Tamanho do espaço &#128208;</div>
+      <div class="section-subtitle">Qual o porte do local?</div>
+      <div class="option-grid cols3" id="tamanho-espaco">
+        <div class="option-card" data-value="Pequeno"><div class="oc-icon">&#127969;</div><div class="oc-label">Pequeno</div><div class="oc-sub">Até 80m²</div></div>
+        <div class="option-card" data-value="Médio"><div class="oc-icon">&#127967;&#65039;</div><div class="oc-label">Médio</div><div class="oc-sub">80 a 300m²</div></div>
+        <div class="option-card" data-value="Grande"><div class="oc-icon">&#127984;</div><div class="oc-label">Grande</div><div class="oc-sub">Acima de 300m²</div></div>
+      </div>
+    </div>
+    <div class="form-nav">
+      <button class="btn-back">&#8592; Voltar</button>
+      <button class="btn-primary">Continuar &#8594;</button>
+    </div>
+  </div>
+
+  <!-- STEP 3 -->
+  <div class="screen" id="screen-step3">
+    <div class="progress-wrap">
+      <div class="progress-bar-bg"><div class="progress-bar-fill" style="width:85%"></div></div>
+      <div class="progress-text">Etapa 3 de 3 — Nível, som e adicionais</div>
+    </div>
+    <div class="form-section">
+      <div class="section-title">Nível do evento &#11088;</div>
+      <div class="section-subtitle">Qual o padrão desejado?</div>
+      <div class="option-grid cols3" id="nivel-evento">
+        <div class="option-card" data-value="Básico"><div class="oc-icon">&#11088;</div><div class="oc-label">Básico</div><div class="oc-sub">Funcional</div></div>
+        <div class="option-card" data-value="Intermediário"><div class="oc-icon">&#11088;&#11088;</div><div class="oc-label">Intermediário</div><div class="oc-sub">Com efeitos</div></div>
+        <div class="option-card" data-value="Premium"><div class="oc-icon">&#128081;</div><div class="oc-label">Premium</div><div class="oc-sub">Alto impacto</div></div>
+      </div>
+    </div>
+
+    <!-- TIPO DE SOM: MULTI-SELECT -->
+    <div class="form-section">
+      <div class="section-title">Tipo de som &#127925;</div>
+      <div class="hint-tag">&#9996;&#65039; Pode selecionar os dois!</div>
+      <div class="option-grid cols2" id="tipo-som-multi">
+        <div class="multi-option-card" data-value="DJ"><div class="oc-icon">&#127911;</div><div class="oc-label">DJ</div><div class="oc-sub">Música eletrônica / playlist</div></div>
+        <div class="multi-option-card" data-value="Banda"><div class="oc-icon">&#127927;</div><div class="oc-label">Banda</div><div class="oc-sub">Música ao vivo</div></div>
+      </div>
+    </div>
+
+    <!-- ADICIONAIS: TOGGLE CARDS -->
+    <div class="form-section">
+      <div class="section-title">Adicionais &#10024;</div>
+      <div class="section-subtitle">Selecione os itens que deseja incluir</div>
+
+      <div class="toggle-card" id="toggle-led">
+        <div class="toggle-card-icon">&#128250;</div>
+        <div class="toggle-card-info">
+          <h4>Painel de LED</h4>
+          <p>Telão modular HD com estrutura de box truss</p>
+        </div>
+        <div class="toggle-card-price">R$ 1.000 ~ 3.000</div>
+        <div class="toggle-switch" id="switch-led"></div>
+      </div>
+
+      <div class="toggle-card" id="toggle-pista">
+        <div class="toggle-card-icon">&#128131;</div>
+        <div class="toggle-card-info">
+          <h4>Pista Paris (Pista de LED)</h4>
+          <p>Pista de dança iluminada com efeito espelhado</p>
+        </div>
+        <div class="toggle-card-price">R$ 800</div>
+        <div class="toggle-switch" id="switch-pista"></div>
+      </div>
+    </div>
+
+    <div class="form-nav">
+      <button class="btn-back">&#8592; Voltar</button>
+      <button class="btn-primary">Gerar Simulação &#128640;</button>
+    </div>
+  </div>
+
+  <!-- RESULT -->
+  <div class="screen" id="screen-result">
+    <div class="result-header">
+      <div class="result-badge">&#9989; Simulação concluída</div>
+      <h2>Sua estrutura ideal &#127919;</h2>
+      <p>Confira a recomendação personalizada para o seu evento</p>
+    </div>
+    <div class="result-card">
+      <div class="result-card-title"><div class="rc-icon green">&#128203;</div>Resumo do Evento</div>
+      <div class="summary-grid" id="result-summary"></div>
+    </div>
+    <div class="result-card">
+      <div class="result-card-title"><div class="rc-icon purple">&#128266;</div>Sistema de Som</div>
+      <div id="result-som"></div>
+    </div>
+    <div class="result-card">
+      <div class="result-card-title"><div class="rc-icon yellow">&#128161;</div>Iluminação</div>
+      <div id="result-luz"></div>
+    </div>
+    <div class="result-card" id="result-led-card" style="display:none">
+      <div class="result-card-title"><div class="rc-icon cyan">&#128250;</div>Painel de LED</div>
+      <div id="result-led"></div>
+    </div>
+    <div class="result-card" id="result-extras-card" style="display:none">
+      <div class="result-card-title"><div class="rc-icon pink">&#10024;</div>Adicionais Incluídos</div>
+      <div id="result-extras"></div>
+    </div>
+    <div class="price-card">
+      <div class="price-label">&#128176; Estimativa de Investimento</div>
+      <div class="price-value" id="price-total">R$ 0</div>
+      <div class="price-range" id="price-range"></div>
+      <div class="price-breakdown" id="price-breakdown"></div>
+    </div>
+    <button class="btn-whatsapp">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"></path><path d="M12 0C5.373 0 0 5.373 0 12c0 2.118.554 4.107 1.523 5.832L0 24l6.337-1.498C8.02 23.462 9.963 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.893 0-3.677-.519-5.214-1.426l-.374-.222-3.874.915.98-3.777-.244-.388A9.924 9.924 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"></path></svg>
+      Solicitar Orçamento no WhatsApp
+    </button>
+    <button class="btn-secondary">&#128260; Fazer nova simulação</button>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+
+
+
+HTMLEOF
+echo "Done"
+Done		</body></html>
+------MultipartBoundary--YB42YdBBoEZlWSQYHUZMdsLy9lErGVZtsa2DEk3lUA----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-fb91b9c1-a58e-4faa-b2b6-812d04ef2349@mhtml.blink
+
+@charset "windows-1252";
+
+* { margin: 0px; padding: 0px; box-sizing: border-box; }
+
+:root { --primary: #7C3AED; --primary-light: #A78BFA; --primary-dark: #5B21B6; --accent: #F59E0B; --bg: #0F0A1E; --bg2: #1A1033; --bg3: #231744; --card: #1E1538; --text: #F3F0FF; --text2: #A99DC2; --success: #10B981; --border: #3D2B6E; }
+
+body { font-family: "Segoe UI", system-ui, sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; overflow-x: hidden; }
+
+.particles { position: fixed; top: 0px; left: 0px; width: 100%; height: 100%; pointer-events: none; z-index: 0; overflow: hidden; }
+
+.particle { position: absolute; border-radius: 50%; background: var(--primary-light); opacity: 0.08; animation: auto linear 0s infinite normal none running float; }
+
+@keyframes float { 
+  0% { transform: translateY(100vh) scale(0); opacity: 0; }
+  10% { opacity: 0.08; }
+  90% { opacity: 0.08; }
+  100% { transform: translateY(-10vh) scale(1); opacity: 0; }
+}
+
+.app { position: relative; z-index: 1; }
+
+header { padding: 20px 24px; display: flex; align-items: center; gap: 12px; border-bottom: 1px solid var(--border); background: rgba(15, 10, 30, 0.8); backdrop-filter: blur(10px); position: sticky; top: 0px; z-index: 100; }
+
+.logo { width: 38px; height: 38px; border-radius: 10px; background: linear-gradient(135deg, var(--primary), var(--accent)); display: flex; align-items: center; justify-content: center; font-size: 20px; }
+
+.brand { font-size: 18px; font-weight: 700; }
+
+.brand span { color: var(--primary-light); }
+
+.screen { display: none; max-width: 680px; margin: 0px auto; padding: 32px 20px 60px; }
+
+.screen.active { display: block; animation: 0.35s ease 0s 1 normal none running slideUp; }
+
+@keyframes slideUp { 
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0px); }
+}
+
+.hero { text-align: center; padding: 60px 0px 40px; }
+
+.hero-icon { width: 90px; height: 90px; border-radius: 24px; background: linear-gradient(135deg, var(--primary), var(--accent)); display: flex; align-items: center; justify-content: center; font-size: 44px; margin: 0px auto 28px; box-shadow: rgba(124, 58, 237, 0.4) 0px 0px 60px; animation: 3s ease-in-out 0s infinite normal none running pulse; }
+
+@keyframes pulse { 
+  0%, 100% { box-shadow: rgba(124, 58, 237, 0.3) 0px 0px 40px; }
+  50% { box-shadow: rgba(124, 58, 237, 0.6) 0px 0px 80px; }
+}
+
+.hero h1 { font-size: 34px; font-weight: 800; line-height: 1.2; margin-bottom: 16px; }
+
+.hero h1 span { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin: ; background-color: ; background-clip: text; -webkit-text-fill-color: transparent; }
+
+.hero p { color: var(--text2); font-size: 17px; line-height: 1.6; max-width: 440px; margin: 0px auto 40px; }
+
+.features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-bottom: 40px; }
+
+.feat-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 16px; text-align: left; }
+
+.feat-card .feat-icon { font-size: 26px; margin-bottom: 8px; }
+
+.feat-card h4 { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+
+.feat-card p { font-size: 12px; color: var(--text2); }
+
+.btn-primary { width: 100%; padding: 18px; border-radius: 14px; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: white; font-size: 17px; font-weight: 700; cursor: pointer; transition: 0.3s; box-shadow: rgba(124, 58, 237, 0.35) 0px 8px 30px; }
+
+.btn-primary:hover { transform: translateY(-2px); box-shadow: rgba(124, 58, 237, 0.5) 0px 12px 40px; }
+
+.btn-secondary { width: 100%; padding: 16px; border-radius: 14px; border: 2px solid var(--border); background: transparent; color: var(--text2); font-size: 15px; font-weight: 600; cursor: pointer; transition: 0.3s; margin-top: 12px; }
+
+.btn-secondary:hover { border-color: var(--primary-light); color: var(--primary-light); }
+
+.btn-whatsapp { width: 100%; padding: 18px; border-radius: 14px; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; background: linear-gradient(135deg, rgb(37, 211, 102), rgb(18, 140, 126)); color: white; font-size: 17px; font-weight: 700; cursor: pointer; transition: 0.3s; display: flex; align-items: center; justify-content: center; gap: 10px; box-shadow: rgba(37, 211, 102, 0.3) 0px 8px 30px; }
+
+.btn-whatsapp:hover { transform: translateY(-2px); box-shadow: rgba(37, 211, 102, 0.5) 0px 12px 40px; }
+
+.option-grid { display: grid; gap: 10px; }
+
+.option-grid.cols2 { grid-template-columns: repeat(2, 1fr); }
+
+.option-grid.cols3 { grid-template-columns: repeat(3, 1fr); }
+
+.option-card { background: var(--card); border: 2px solid var(--border); border-radius: 12px; padding: 14px 12px; cursor: pointer; transition: 0.25s; text-align: center; position: relative; overflow: hidden; }
+
+.option-card .oc-icon { font-size: 24px; margin-bottom: 6px; }
+
+.option-card .oc-label { font-size: 13px; font-weight: 600; }
+
+.option-card .oc-sub { font-size: 11px; color: var(--text2); margin-top: 3px; }
+
+.option-card.selected { border-color: var(--primary); background: rgba(124, 58, 237, 0.15); box-shadow: rgba(124, 58, 237, 0.2) 0px 0px 20px; }
+
+.option-card.selected::after { content: "\2713 "; position: absolute; top: 7px; right: 9px; width: 18px; height: 18px; background: var(--primary); border-radius: 50%; font-size: 10px; color: white; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+
+.option-card:hover { border-color: var(--primary-light); }
+
+.multi-option-card { background: var(--card); border: 2px solid var(--border); border-radius: 12px; padding: 14px 12px; cursor: pointer; transition: 0.25s; text-align: center; position: relative; overflow: hidden; }
+
+.multi-option-card .oc-icon { font-size: 24px; margin-bottom: 6px; }
+
+.multi-option-card .oc-label { font-size: 13px; font-weight: 600; }
+
+.multi-option-card .oc-sub { font-size: 11px; color: var(--text2); margin-top: 3px; }
+
+.multi-option-card.selected { border-color: var(--primary); background: rgba(124, 58, 237, 0.15); box-shadow: rgba(124, 58, 237, 0.2) 0px 0px 20px; }
+
+.multi-option-card.selected::after { content: "\2713 "; position: absolute; top: 7px; right: 9px; width: 18px; height: 18px; background: var(--primary); border-radius: 50%; font-size: 10px; color: white; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+
+.multi-option-card:hover { border-color: var(--primary-light); }
+
+.toggle-card { background: var(--card); border: 2px solid var(--border); border-radius: 14px; padding: 16px 18px; cursor: pointer; transition: 0.25s; display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+
+.toggle-card:hover { border-color: var(--primary-light); }
+
+.toggle-card.selected { border-color: var(--primary); background: rgba(124, 58, 237, 0.12); box-shadow: rgba(124, 58, 237, 0.2) 0px 0px 16px; }
+
+.toggle-card-icon { font-size: 28px; flex-shrink: 0; }
+
+.toggle-card-info { flex: 1 1 0%; }
+
+.toggle-card-info h4 { font-size: 14px; font-weight: 700; margin-bottom: 3px; }
+
+.toggle-card-info p { font-size: 12px; color: var(--text2); }
+
+.toggle-card-price { font-size: 13px; font-weight: 700; color: var(--accent); flex-shrink: 0; }
+
+.toggle-switch { width: 44px; height: 24px; border-radius: 12px; background: var(--bg3); border: 2px solid var(--border); position: relative; flex-shrink: 0; transition: 0.3s; }
+
+.toggle-switch::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--text2); transition: 0.3s; }
+
+.toggle-card.selected .toggle-switch { background: var(--primary); border-color: var(--primary); }
+
+.toggle-card.selected .toggle-switch::after { left: 22px; background: white; }
+
+.number-input-wrap { display: flex; align-items: center; background: var(--card); border: 2px solid var(--border); border-radius: 12px; overflow: hidden; width: 100%; }
+
+.number-input-wrap input { flex: 1 1 0%; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; outline: none; color: var(--text); font-size: 18px; font-weight: 600; text-align: center; padding: 14px 8px; }
+
+.num-btn { width: 52px; height: 52px; background: var(--bg3); border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; color: var(--text); font-size: 22px; cursor: pointer; transition: background 0.2s; }
+
+.num-btn:hover { background: var(--primary); }
+
+.slider-wrap { padding: 8px 0px; }
+
+input[type="range"] { appearance: none; width: 100%; height: 6px; border-radius: 3px; background: var(--bg3); outline: none; }
+
+input[type="range"]::-webkit-slider-thumb { appearance: none; width: 22px; height: 22px; border-radius: 50%; background: var(--primary); cursor: pointer; box-shadow: rgba(124, 58, 237, 0.5) 0px 0px 10px; }
+
+.slider-labels { display: flex; justify-content: space-between; font-size: 12px; color: var(--text2); margin-top: 8px; }
+
+.form-section { margin-bottom: 28px; }
+
+.section-title { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+
+.section-subtitle { font-size: 14px; color: var(--text2); margin-bottom: 20px; }
+
+.form-nav { display: flex; gap: 12px; margin-top: 32px; }
+
+.form-nav .btn-primary { flex: 2 1 0%; }
+
+.btn-back { flex: 1 1 0%; padding: 16px; border-radius: 14px; border: 2px solid var(--border); background: transparent; color: var(--text2); font-size: 15px; font-weight: 600; cursor: pointer; transition: 0.3s; }
+
+.btn-back:hover { border-color: var(--primary-light); color: var(--primary-light); }
+
+.progress-wrap { margin-bottom: 28px; }
+
+.progress-bar-bg { background: var(--bg3); border-radius: 4px; height: 6px; }
+
+.progress-bar-fill { height: 100%; border-radius: 4px; background: linear-gradient(90deg, var(--primary), var(--accent)); transition: width 0.5s; }
+
+.progress-text { font-size: 12px; color: var(--text2); margin-top: 6px; }
+
+.result-header { text-align: center; padding: 28px 0px 24px; }
+
+.result-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(16, 185, 129, 0.15); border: 1px solid var(--success); border-radius: 30px; padding: 8px 18px; font-size: 13px; color: var(--success); font-weight: 600; margin-bottom: 20px; }
+
+.result-header h2 { font-size: 26px; font-weight: 800; margin-bottom: 8px; }
+
+.result-header p { color: var(--text2); font-size: 15px; }
+
+.result-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px; margin-bottom: 16px; }
+
+.result-card-title { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+
+.rc-icon { width: 36px; height: 36px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+
+.rc-icon.purple { background: rgba(124, 58, 237, 0.2); }
+
+.rc-icon.yellow { background: rgba(245, 158, 11, 0.2); }
+
+.rc-icon.cyan { background: rgba(6, 182, 212, 0.2); }
+
+.rc-icon.green { background: rgba(16, 185, 129, 0.2); }
+
+.rc-icon.pink { background: rgba(236, 72, 153, 0.2); }
+
+.result-item { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
+
+.result-item:last-child { margin-bottom: 0px; }
+
+.ri-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--primary-light); margin-top: 6px; flex-shrink: 0; }
+
+.ri-text { font-size: 14px; color: var(--text2); line-height: 1.5; }
+
+.ri-text strong { color: var(--text); }
+
+.summary-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+
+.sum-label { font-size: 11px; color: var(--text2); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 3px; }
+
+.sum-value { font-size: 14px; font-weight: 600; }
+
+.price-card { background: linear-gradient(135deg, rgba(124, 58, 237, 0.2), rgba(245, 158, 11, 0.1)); border: 1px solid var(--primary); border-radius: 16px; padding: 24px; text-align: center; margin-bottom: 16px; }
+
+.price-label { font-size: 13px; color: var(--text2); margin-bottom: 8px; font-weight: 500; }
+
+.price-value { font-size: 38px; font-weight: 800; color: var(--accent); line-height: 1; margin-bottom: 6px; }
+
+.price-range { font-size: 14px; color: var(--text2); }
+
+.price-breakdown { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border); text-align: left; }
+
+.pb-item { display: flex; justify-content: space-between; align-items: center; padding: 8px 0px; font-size: 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.04); }
+
+.pb-item:last-child { border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor; }
+
+.pb-name { color: var(--text2); }
+
+.pb-price { font-weight: 600; color: var(--text); }
+
+.toast { position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%); background: var(--primary); color: white; padding: 12px 24px; border-radius: 30px; font-size: 14px; font-weight: 600; opacity: 0; transition: opacity 0.3s; pointer-events: none; z-index: 999; white-space: nowrap; }
+
+.toast.show { opacity: 1; }
+
+.hint-tag { display: inline-block; background: rgba(124, 58, 237, 0.15); border: 1px solid var(--border); border-radius: 20px; padding: 4px 12px; font-size: 11px; color: var(--primary-light); margin-bottom: 14px; }
+
+@media (max-width: 420px) {
+  .features { grid-template-columns: 1fr; }
+  .summary-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 26px; }
+}
+------MultipartBoundary--YB42YdBBoEZlWSQYHUZMdsLy9lErGVZtsa2DEk3lUA------
